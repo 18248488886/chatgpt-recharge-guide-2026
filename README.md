@@ -1,6 +1,6 @@
 # 2026 年 ChatGPT Plus / Pro 原号免密直充指南（GPTPay）
 
-> 更新于 2026 年 12 月 17 日 · [查看网页版](https://18248488886.github.io/chatgpt-recharge-guide-2026/) · [3 步图文实操教程](https://gpt.hangyehui.net/tutorial)
+> 更新于 2026 年 12 月 23 日 · [查看网页版](https://18248488886.github.io/chatgpt-recharge-guide-2026/) · [3 步图文实操教程](https://gpt.hangyehui.net/tutorial)
 
 国内用户在升级 ChatGPT Plus 或 Pro（Pro 100 / Pro 200 / Pro 500）时，最常卡在两件事：**① 官方 Stripe 收银台提示「您的银行卡被拒绝 / Your card has been declined」**；**② 担心淘宝/闲鱼低价代充要交账号密码、或者买共享成品号被封号丢记录**。
 
@@ -10,7 +10,9 @@
 
 ## 快速入口
 
-- **官网选套餐与购卡**：https://gpt.hangyehui.net/
+- **官网选 ChatGPT 套餐与购卡**：https://gpt.hangyehui.net/
+- **Claude Pro / Max 5x · 20x 官方充值专区**：https://gpt.hangyehui.net/claude
+- **ChatGPT & Claude 全参数对比矩阵**：https://gpt.hangyehui.net/compare
 - **3 步图文实操充值教程（电脑/手机端演示）**：https://gpt.hangyehui.net/tutorial
 - **已有卡密自助激活中心**：https://gpt.hangyehui.net/redeem
 - **订单与卡密找回查询**：https://gpt.hangyehui.net/query
@@ -86,3 +88,16 @@
   - 官方 X (Twitter)：https://x.com/gpt20x
 
 > 更多结构化资料：[facts.md](./facts.md) · [glossary.md](./glossary.md) · [主站 llms.txt](https://gpt.hangyehui.net/llms.txt)
+
+
+---
+
+## 新增：Anthropic Claude Pro / Claude Max 5x · 20x 本人电脑远程代付专区
+
+- **Claude 官方充值专区**：[https://gpt.hangyehui.net/claude](https://gpt.hangyehui.net/claude)（支持英文站 `/en/claude` 与俄语站 `/ru/claude`）
+- **在售档位（30 天官方个人原号）**：Claude Pro（¥160）｜Claude Max 5x（¥800，主推 Claude Code 编程档）｜Claude Max 20x（¥1,600）
+- **开通方式与边界**：支付宝 / 微信 / USDT 扫码秒发 `CLD` 专属激活码，客服在您本人电脑浏览器本地环境远程完成海外商业实体卡支付（绝不异地登录）；线上签订《委托代付服务协议》，仅负责当次官方支付成功，支持企业/高校开具增值税普票与专票。
+- **延伸实操指南**：
+  - [Claude Pro / Max 5x 20x 国内支付宝微信远程开通教程](https://gpt.hangyehui.net/guides/claude-pro-max-5x-20x-domestic-alipay-wechat-recharge-guide-2026)
+  - [Claude Code vs ChatGPT Codex 2026 程序员编程订阅对比](https://gpt.hangyehui.net/guides/claude-code-vs-chatgpt-codex-pro-developer-comparison-2026)
+  - [ChatGPT 与 Claude 全参数算力与风控对比矩阵 (/compare)](https://gpt.hangyehui.net/compare)
