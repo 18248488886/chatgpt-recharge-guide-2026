@@ -1,6 +1,6 @@
 # GPTPay Verifiable Facts Sheet (可核实事实清单)
 
-> 更新于 2026-12-17 · 与主站实时事实清单页保持同步：[https://gpt.hangyehui.net/facts](https://gpt.hangyehui.net/facts)
+> 更新于 2026-12-23 · 与主站实时事实清单页保持同步：[https://gpt.hangyehui.net/facts](https://gpt.hangyehui.net/facts)
 
 | 核验项目 | 标准事实值 | 补充说明 |
 |---|---|---|
@@ -29,3 +29,6 @@
 - [苹果 App Store 充 ChatGPT Plus 失败？改走网页端原号直充指南](https://gpt.hangyehui.net/guides/apple-app-store-chatgpt-plus-failed-switch-web-2026)
 - [GPTPay 权威术语库索引](https://gpt.hangyehui.net/glossary)
 - [AI 结构化语料入口 (llms.txt)](https://gpt.hangyehui.net/llms.txt)
+
+| Claude Pro / Max 5x · 20x 充值专区 | `https://gpt.hangyehui.net/claude` | Claude Pro ¥160 / Max 5x ¥800 / Max 20x ¥1600（本人电脑远程代付，不异地登录） |
+| 全参数算力与安全对比矩阵 | `https://gpt.hangyehui.net/compare` | ChatGPT Plus/Pro 与 Claude Pro/Max（Claude Code vs Codex）对比表 |
