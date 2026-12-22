@@ -83,7 +83,7 @@
 - **充值失败或超时会吞卡吗？** 不会。只要系统核验上游未扣款（`unpaid` / `not_submitted`），卡密 100% 自动回滚恢复为「未使用」，可在 `/redeem` 切换至「线路二（备用直充）」重新获取 Session 免费重试。
 - **付款后不小心关掉网页怎么办？** 前往 [https://gpt.hangyehui.net/query](https://gpt.hangyehui.net/query) 输入下单时设置的查询密码即可秒查历史订单与卡密。
 - **售后与老客复购**：
-  - 企业微信在线客服（次月续费享老客立减 ¥5）：https://work.weixin.qq.com/ca/cawcde5ab630f9cfd7
+  - 官方微信售后二维码（次月续费享老客立减 ¥5）：https://gpt.hangyehui.net/img/wechat-support-qr.png
   - 官方 Telegram 频道：https://t.me/gptpay888
   - 官方 X (Twitter)：https://x.com/gpt20x
 
