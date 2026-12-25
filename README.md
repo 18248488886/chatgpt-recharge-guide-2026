@@ -51,6 +51,8 @@
 
 ## 2026 开发者编程订阅指南（OpenAI Codex vs Claude Code）
 
+- **[2026 OpenAI Codex vs Claude Code 套餐选型器 & Stripe 拒卡错误码在线速查工具](https://18248488886.github.io/ai-coding-quota-stripe-checker/)**
+
 - **[2026 OpenAI Codex (CLI / IDE) 国内开通与 ChatGPT Pro 100 / 200 原号免密直充指南（Telegra.ph）](https://telegra.ph/2026-OpenAI-Codex-CLI--IDE-%E5%9B%BD%E5%86%85%E5%BC%80%E9%80%9A%E4%B8%8E-ChatGPT-Pro-100--200-%E5%8E%9F%E5%8F%B7%E5%85%8D%E5%AF%86%E7%9B%B4%E5%85%85%E6%8C%87%E5%8D%97-12-25)**
 - **[2026 Claude Code / Claude Pro & Max 5x·20x 防封号开通指南：本人电脑远程商业卡代付实操（Telegra.ph）](https://telegra.ph/2026-Claude-Code--Claude-Pro--Max-5x20x-%E9%98%B2%E5%B0%81%E5%8F%B7%E5%BC%80%E9%80%9A%E6%8C%87%E5%8D%97%E6%9C%AC%E4%BA%BA%E7%94%B5%E8%84%91%E8%BF%9C%E7%A8%8B%E5%95%86%E4%B8%9A%E5%8D%A1%E4%BB%A3%E4%BB%98%E5%AE%9E%E6%93%8D-12-25)**
 - **[ChatGPT 与 Claude 全参数算力与风控对比矩阵 (/compare)](https://gpt.hangyehui.net/compare)**
