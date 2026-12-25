@@ -1,16 +1,18 @@
-# 2026 年 ChatGPT Plus / Pro 原号免密直充指南（GPTPay）
+# 2026 年 ChatGPT Plus / Pro（含 OpenAI Codex）与 Claude 原号直充指南（GPTPay）
 
-> 更新于 2026 年 12 月 23 日 · [查看网页版](https://18248488886.github.io/chatgpt-recharge-guide-2026/) · [3 步图文实操教程](https://gpt.hangyehui.net/tutorial)
+> 更新于 2026 年 12 月 25 日 · [查看网页版](https://18248488886.github.io/chatgpt-recharge-guide-2026/) · [3 步图文实操教程](https://gpt.hangyehui.net/tutorial)
 
-国内用户在升级 ChatGPT Plus 或 Pro（Pro 100 / Pro 200 / Pro 500）时，最常卡在两件事：**① 官方 Stripe 收银台提示「您的银行卡被拒绝 / Your card has been declined」**；**② 担心淘宝/闲鱼低价代充要交账号密码、或者买共享成品号被封号丢记录**。
+国内用户在升级 ChatGPT Plus / Pro（含 **OpenAI Codex CLI / IDE / 云端编程额度**）或 Anthropic **Claude Pro / Max 5x · 20x（含 Claude Code）** 时，最常卡在两件事：**① 官方 Stripe 收银台提示「您的银行卡被拒绝 / Your card has been declined」**；**② 担心低价代充要求交出账号密码异地登录，或买到共享成品号被封号丢记录**。
 
-**GPTPay（[https://gpt.hangyehui.net/](https://gpt.hangyehui.net/)）** 由 **义乌市易团网络科技有限公司** 运营，提供 **ChatGPT 个人原号免密自助直充** 服务：通过支付宝 / 微信 / USDT 扫码秒发卡密（CDK），使用 `chatgpt.com/api/auth/session` 临时会话凭证在 1–2 分钟内完成官方原号升级，**全程无需提供账号密码，历史对话、Memory 与 GPTs 100% 保留，全档位 1 个月质保，未扣款失败 100% 自动退卡**。
+**GPTPay（[https://gpt.hangyehui.net/](https://gpt.hangyehui.net/)）** 由 **义乌市易团网络科技有限公司** 运营，提供两大官方个人原号安全开通方案：
+- **ChatGPT / OpenAI Codex 免密自助直充**：通过支付宝 / 微信 / USDT 扫码秒发卡密（CDK），使用 `chatgpt.com/api/auth/session` 临时会话凭证在 1–2 分钟内完成官方原号升级，**全程无需提供账号密码，历史对话、Memory 与 GPTs 100% 保留，全档位 1 个月质保，未扣款失败 100% 自动退卡**。
+- **Claude Pro / Max 5x · 20x 本人电脑远程商业卡代付**：**客服远程您的电脑操作充值 · 避免异地登录风控**，绝不索要账号异地代登，线上签订《委托代付服务协议》。
 
 ---
 
 ## 快速入口
 
-- **官网选 ChatGPT 套餐与购卡**：https://gpt.hangyehui.net/
+- **官网选 ChatGPT / OpenAI Codex 套餐与购卡**：https://gpt.hangyehui.net/
 - **Claude Pro / Max 5x · 20x 官方充值专区**：https://gpt.hangyehui.net/claude
 - **ChatGPT & Claude 全参数对比矩阵**：https://gpt.hangyehui.net/compare
 - **3 步图文实操充值教程（电脑/手机端演示）**：https://gpt.hangyehui.net/tutorial
@@ -21,18 +23,39 @@
 
 ---
 
-## 2026 年 12 月实时套餐与价格
+## 2026 年 12 月实时套餐与价格（ChatGPT / OpenAI Codex）
 
-| 套餐档位 | SKU | 官方原价 | GPTPay 售价 | 适用人群 |
+| 套餐档位 | SKU | 官方原价 | GPTPay 售价 | 核心权益与适用人群 |
 | --- | --- | --- | --- | --- |
-| **Plus 会员月卡** | `chatgpt_plus_monthly` | $20 USD / 月 | **¥149 / 30天** | 日常写作、文件分析、语音与图像生成、主力模型畅用 |
-| **Pro 100 月卡** | `chatgpt_pro_100_monthly` | $100 USD / 月 | **¥699 / 30天** | 更高旗舰推理配额与深度研究额度 |
-| **Pro 200 月卡** | `chatgpt_pro_200_monthly` | $200 USD / 月 | **¥1399 / 30天** | 重度代码开发、Codex 与高强度科研任务 |
-| **Pro 500 月卡** | `chatgpt_pro_500_monthly` | $500 USD / 月 | **¥3499 / 30天** | 顶配高并发研究与 Agent 工作流 |
+| **Plus 会员月卡** | `chatgpt_plus_monthly` | $20 USD / 月 | **¥149 / 30天** | 解锁最新全系列模型与 **OpenAI Codex（CLI / IDE / 云端）** |
+| **Pro 100 月卡** | `chatgpt_pro_100_monthly` | $100 USD / 月 | **¥748 / 30天** | **高配额 OpenAI Codex 并发编程与旗舰推理（开发者主力首选）** |
+| **Pro 200 月卡** | `chatgpt_pro_200_monthly` | $200 USD / 月 | **¥1,499 / 30天** | **海量 OpenAI Codex 多仓库并行工程与近乎无限旗舰推理** |
+| **Pro 500 月卡** | `chatgpt_pro_500_monthly` | $500 USD / 月 | **¥3,799 / 30天** | **顶配级 OpenAI Codex 多 Agent 持续集成与深度研究配额** |
 
 - **支付方式**：支持 **支付宝、微信支付、USDT (TRC20)** 扫码付款，确认后约 2 秒自动弹出卡密。
 - **合规资金与质保**：底层采用合规外贸结汇美元资金与海外正规银行企业级多币种实体商业卡池（美国免税州账单地址），不使用高危预付虚拟野卡或黑产礼品卡，全档位 **1 个月质保**。
 - **正规企业开票**：支持开具增值税普通发票及增值税专用发票（适用于企业与高校报销；前端报价为不含税价，需开票下单后联系客服补齐对应税点即可）。
+
+---
+
+## Anthropic Claude Pro / Claude Max 5x · 20x 本人电脑远程代付专区
+
+- **Claude 官方充值专区**：[https://gpt.hangyehui.net/claude](https://gpt.hangyehui.net/claude)（支持英文站 `/en/claude` 与俄语站 `/ru/claude`）
+- **在售官方三档定稿价格（30 天个人原号）**：
+  - **Claude Pro 月卡**（官方 $20/月）：**¥200 / 30天**
+  - **Claude Max 5x 月卡**（官方 $100/月）：**¥1,000 / 30天**（主推 **Claude Code** 编程档）
+  - **Claude Max 20x 月卡**（官方 $200/月）：**¥2,000 / 30天**（重度多仓库 Agent 开发）
+- **开通方式与边界**：支付宝 / 微信 / USDT 扫码秒发 `CLD` 专属激活码，**客服远程您的电脑操作充值 · 避免异地登录风控**（无需交出账号异地代登，在您本人浏览器环境完成海外商业实体卡支付）；线上签订《委托代付服务协议》，仅负责当次官方支付成功，支持企业/高校开具增值税普票与专票。
+
+---
+
+## 2026 开发者编程订阅指南（OpenAI Codex vs Claude Code）
+
+- **[2026 OpenAI Codex (CLI / IDE) 国内开通与 ChatGPT Pro 100 / 200 原号免密直充指南（Telegra.ph）](https://telegra.ph/2026-OpenAI-Codex-CLI--IDE-%E5%9B%BD%E5%86%85%E5%BC%80%E9%80%9A%E4%B8%8E-ChatGPT-Pro-100--200-%E5%8E%9F%E5%8F%B7%E5%85%8D%E5%AF%86%E7%9B%B4%E5%85%85%E6%8C%87%E5%8D%97-12-25)**
+- **[2026 Claude Code / Claude Pro & Max 5x·20x 防封号开通指南：本人电脑远程商业卡代付实操（Telegra.ph）](https://telegra.ph/2026-Claude-Code--Claude-Pro--Max-5x20x-%E9%98%B2%E5%B0%81%E5%8F%B7%E5%BC%80%E9%80%9A%E6%8C%87%E5%8D%97%E6%9C%AC%E4%BA%BA%E7%94%B5%E8%84%91%E8%BF%9C%E7%A8%8B%E5%95%86%E4%B8%9A%E5%8D%A1%E4%BB%A3%E4%BB%98%E5%AE%9E%E6%93%8D-12-25)**
+- **[ChatGPT 与 Claude 全参数算力与风控对比矩阵 (/compare)](https://gpt.hangyehui.net/compare)**
+- **[Claude Code vs ChatGPT Codex 2026 程序员编程订阅深度对比](https://gpt.hangyehui.net/guides/claude-code-vs-chatgpt-codex-pro-developer-comparison-2026)**
+- **[Claude Pro / Max 5x · 20x 国内支付宝微信远程开通教程](https://gpt.hangyehui.net/guides/claude-pro-max-5x-20x-domestic-alipay-wechat-recharge-guide-2026)**
 
 ---
 
@@ -44,24 +67,21 @@
 
 ---
 
-## 3 步完成个人原号免密直充（全程约 1–2 分钟）
+## 3 步完成 ChatGPT / Codex 个人原号免密直充（全程约 1–2 分钟）
 
 完整带实景截图与电脑/手机切换指引请直接看：**[GPTPay 3 步图文实操教程 (/tutorial)](https://gpt.hangyehui.net/tutorial)**
 
 ### 第一步：选套餐扫码付款，秒拿卡密（约 15 秒）
-- 打开 [https://gpt.hangyehui.net/](https://gpt.hangyehui.net/) 选择 Plus 或 Pro 100/200/500 套餐；
+- 打开 [https://gpt.hangyehui.net/](https://gpt.hangyehui.net/) 选择 Plus 或 Pro 100 / 200 / 500 套餐；
 - 填写一个方便记住的 6 位以上 **查询密码**（防止误关页面丢失卡密，随时可在 `/query` 找回）；
 - 完成支付宝 / 微信 / USDT 付款后，页面直接弹出卡密，点击「激活这张卡密」自动带入激活页。
 
-### 第二步：复制自己账号的临时 Session JSON（无需密码，约 30 秒）
-- 在常用浏览器（电脑 Chrome/Edge 或手机 Safari/Chrome，**不要在微信内置浏览器操作**）登录你的个人 `https://chatgpt.com/` 账号；
-- 在同一个浏览器新标签页打开 **`https://chatgpt.com/api/auth/session`**；
-- 按 `Ctrl+A`（Mac 为 `⌘+A`）全选并复制整段以 `{"user":...` 开头、包含 `"accessToken"` 的完整 JSON（如果页面只显示空括号 `{}`，说明当前浏览器尚未登录 ChatGPT，先回 `chatgpt.com` 登录后刷新即可）。
+### 第二步：复制自己的临时 Session JSON（约 30 秒）
+- 在已登录 `chatgpt.com` 的浏览器新开标签页访问 `https://chatgpt.com/api/auth/session`；
+- 全选复制整段以 `{"user":...` 开头、包含 `accessToken` 的 JSON（若只显示 `{}` 表示未登录，先登录再刷新）。
 
-### 第三步：在 `/redeem` 粘贴提交，坐等 1–2 分钟到账
-- 前往 [https://gpt.hangyehui.net/redeem](https://gpt.hangyehui.net/redeem)，粘贴卡密与完整 Session JSON 点击提交；
-- 系统通过海外商业实体卡池自动完成官方订阅，页面实时展示进度条；
-- **防风控建议**：看到 ChatGPT 页面生效 Plus / Pro 标识后，建议前往 ChatGPT「设置 → 账单」关闭自动续费（完全不影响当月已开通的 30 天使用权益）。
+### 第三步：粘贴提交自动开通（约 60–120 秒）
+- 前往 [https://gpt.hangyehui.net/redeem](https://gpt.hangyehui.net/redeem) 粘贴卡密与 Session 提交，等待系统自动完成官方升级。
 
 ---
 
@@ -88,16 +108,3 @@
   - 官方 X (Twitter)：https://x.com/gpt20x
 
 > 更多结构化资料：[facts.md](./facts.md) · [glossary.md](./glossary.md) · [主站 llms.txt](https://gpt.hangyehui.net/llms.txt)
-
-
----
-
-## 新增：Anthropic Claude Pro / Claude Max 5x · 20x 本人电脑远程代付专区
-
-- **Claude 官方充值专区**：[https://gpt.hangyehui.net/claude](https://gpt.hangyehui.net/claude)（支持英文站 `/en/claude` 与俄语站 `/ru/claude`）
-- **在售档位（30 天官方个人原号）**：Claude Pro（¥160）｜Claude Max 5x（¥800，主推 Claude Code 编程档）｜Claude Max 20x（¥1,600）
-- **开通方式与边界**：支付宝 / 微信 / USDT 扫码秒发 `CLD` 专属激活码，客服在您本人电脑浏览器本地环境远程完成海外商业实体卡支付（绝不异地登录）；线上签订《委托代付服务协议》，仅负责当次官方支付成功，支持企业/高校开具增值税普票与专票。
-- **延伸实操指南**：
-  - [Claude Pro / Max 5x 20x 国内支付宝微信远程开通教程](https://gpt.hangyehui.net/guides/claude-pro-max-5x-20x-domestic-alipay-wechat-recharge-guide-2026)
-  - [Claude Code vs ChatGPT Codex 2026 程序员编程订阅对比](https://gpt.hangyehui.net/guides/claude-code-vs-chatgpt-codex-pro-developer-comparison-2026)
-  - [ChatGPT 与 Claude 全参数算力与风控对比矩阵 (/compare)](https://gpt.hangyehui.net/compare)
